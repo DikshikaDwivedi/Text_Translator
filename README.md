@@ -1,2 +1,2 @@
 # Text_Translator
-Tesxt Translator Description
+Text Translator Description
